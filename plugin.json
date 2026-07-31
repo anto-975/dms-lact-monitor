@@ -1,0 +1,14 @@
+{
+ "id": "lactMonitor",
+    "name": "DMS LACT Monitor",
+    "capabilities": ["dankbar-widget"],
+    "category": "monitoring",
+    "repo": "https://github.com/yourusername/your-plugin-repo",
+    "path": "optional/path/in/monorepo",
+    "author": "anto-975",
+    "description": "Widget for advanced monitoring of GPU information using LACT",
+    "dependencies": ["LACT"],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://url/to/screenshot.png"
+}
